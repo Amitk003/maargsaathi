@@ -10,6 +10,7 @@ import com.techmania.maargdarshak.users.ui.screen.auth.forgotpassword.ForgotPass
 import com.techmania.maargdarshak.users.ui.screen.auth.login.LoginScreen
 import com.techmania.maargdarshak.users.ui.screen.auth.signup.SignupScreen
 import com.techmania.maargdarshak.users.ui.screen.busresults.BusResultsScreen
+import com.techmania.maargdarshak.users.ui.screen.chatbot.ChatbotScreen
 import com.techmania.maargdarshak.users.ui.screen.main.MainScreen
 import com.techmania.maargdarshak.users.ui.screen.map.LiveMapScreen
 import com.techmania.maargdarshak.users.ui.screen.permissions.PermissionRequestScreen
@@ -55,6 +56,10 @@ fun NavGraph(
 
         composable(route = Screen.PlaceSearch.route) {
             PlaceSearchScreen(navController = navController)
+        }
+
+        composable(route = Screen.Chatbot.route) {
+            ChatbotScreen(navController = navController)
         }
 
         composable(

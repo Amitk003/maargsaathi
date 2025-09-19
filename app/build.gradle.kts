@@ -37,6 +37,11 @@ android {
             "MAPS_API_KEY",
             "\"${localProperties.getProperty("MAPS_API_KEY")}\""
         )
+        buildConfigField(
+            "String",
+            "GEMINI_API_KEY",
+            "\"${localProperties.getProperty("GEMINI_API_KEY")}\""
+        )
 
         // In android -> defaultConfig
         manifestPlaceholders["MAPS_API_KEY"] = localProperties.getProperty("MAPS_API_KEY")
@@ -102,6 +107,7 @@ dependencies {
     implementation(libs.firebase.auth)
 
     implementation(libs.firebase.firestore)
+    implementation(libs.kotlinx.coroutines.play.services)
 
     implementation(libs.play.services.location)
 
@@ -116,6 +122,7 @@ dependencies {
 
     implementation("com.google.maps.android:maps-utils-ktx:3.4.0")
     implementation(libs.google.auth)
+    implementation(libs.gemini)
 
 
     // Testing

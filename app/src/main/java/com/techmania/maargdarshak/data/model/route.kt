@@ -1,6 +1,6 @@
 package com.techmania.maargdarshak.data.model
 
 data class Route(
+    val routeName: String = "",
     val stops: List<String> = emptyList()
-    // Add other fields like routeName if needed
 )

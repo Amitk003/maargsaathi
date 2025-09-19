@@ -8,6 +8,7 @@ import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.firestore.FirebaseFirestore
 import com.techmania.maargdarshak.BuildConfig
 import com.techmania.maargdarshak.data.network.DirectionsApiService
+import com.techmania.maargdarshak.users.ui.screen.chatbot.ChatbotRepository
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn
@@ -63,4 +64,10 @@ object AppModule {
     @Provides
     @Singleton
     fun provideGeocoder(app: Application): Geocoder = Geocoder(app, Locale.getDefault())
+
+    @Provides
+    @Singleton
+    fun provideChatbotRepository(firestore: FirebaseFirestore): ChatbotRepository {
+        return ChatbotRepository(firestore)
+    }
 }

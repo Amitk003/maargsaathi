@@ -14,6 +14,7 @@ sealed class Screen(val route: String) {
     object PlaceSearch : Screen("place_search")
     object ForgotPassword : Screen("forgot_password")
     object EditProfile : Screen("edit_profile") // <-- ADD THIS NEW ROUTE
+    object Chatbot : Screen("chatbot")
 
     // Route for the map screen with arguments
     object LiveMap : Screen("map/{busId}/{routeId}") {
